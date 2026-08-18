@@ -44,7 +44,7 @@
 3. **Configure Options**:
    - **Mode**: Choose between **Single Mode** or **Queue Mode**.
    - **Target(s)**: Enter username(s) like `@cristiano` or full Instagram profile URLs.
-   - **Delay**: Keep **Random delay range** enabled (`5000ms - 9000ms`) for best safety.
+   - **Delay**: Keep **Random delay range** enabled (`1000ms - 3000ms`) for best safety.
    - **Type**: Select **Followers** or **Following**.
    - **Auto-Save**: Ensure **Auto-save CSV** is checked for instant downloads.
 4. **Start Extraction**: Click **"Start parsing"**.
