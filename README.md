@@ -4,17 +4,6 @@
 
 ---
 
-## ✨ Features
-
-- **♾️ Unlimited Exports**: No 550 or 50 profile caps. Scrapes all followers and following without artificial paywalls or limitations.
-- **📥 Single & Queue Batch Mode**:
-  - **Single Mode**: Export followers/following for any single Instagram profile or URL.
-  - **Queue Mode**: Paste multiple accounts (one per line or comma-separated). The tool extracts each profile sequentially, auto-saves its CSV, pauses for a safety cooldown, and automatically continues to the next account.
-- **🎲 Random Safety Delay Range (5000ms – 9000ms)**: Randomizes request delays to emulate human behavior and avoid Instagram rate limit cooldowns.
-- **⚡ Auto-Save CSV on Completion**: Automatically generates and downloads the `.csv` file upon extraction without requiring manual clicks.
-- **🔔 Notifications & Audio Chime**: Native desktop/browser notifications and an audio chime sound when your extraction finishes.
-- **📱 Mobile Browser Support**: Fully responsive layout designed for mobile Chromium browsers (Kiwi Browser, Lemur, Chrome on Android, etc.) with touch-friendly controls.
-- **📊 Rich Data Fields**: Export User ID, Username, Full Name, Profile Pic URL, Verification Status, and more.
 
 ---
 
@@ -65,7 +54,7 @@
 
 ## 🛡️ Best Practices & Rate Limits
 
-- **Avoid Aggressive Scraping**: Instagram monitors rapid API calls. We recommend using a random delay between `5000ms` and `9000ms` (or higher for large accounts).
+
 - **Cooldown Mode**: If Instagram temporarily rate limits requests, the extension will automatically pause in **Cooldown Mode** and safely retry after the cooldown expires.
 - **Account Safety**: For high-volume exports, consider using a secondary/throwaway Instagram account to protect your main profile.
 
