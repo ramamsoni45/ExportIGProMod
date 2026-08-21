@@ -1,6 +1,6 @@
 # 🚀 IG Export Pro
 
-> A powerful, privacy-first browser extension for extracting Instagram followers and following lists directly into clean **CSV** and **Excel (XLSX)** files with **unlimited exports**, **queue processing**, **random safety delays**, and **mobile browser support**.
+> A powerful, privacy-first browser extension for extracting Instagram followers and following lists directly into clean **CSV** and **Excel (XLSX)** files with **unlimited exports**, **queue processing**, and **multi-username support**.
 
 ---
 
@@ -52,8 +52,37 @@
 
 ---
 
-## 🛡️ Best Practices & Rate Limits
+## 👥 Multiple Usernames Support
 
+**IG Export Pro** supports extracting data for **multiple usernames** in a single session!
+
+### Single Mode
+- Export followers/following for **one username** at a time.
+- Quick and straightforward for single profile exports.
+
+### Queue Mode ⭐
+- Enter **multiple usernames** separated by commas or one per line.
+- The extension will **automatically process** each username in sequence.
+- Each export is saved as a separate CSV/Excel file with the username in the filename.
+- Perfect for batch operations and bulk data collection.
+
+**Example:**
+```
+@user1
+@user2
+@user3
+```
+
+Or:
+```
+@user1, @user2, @user3
+```
+
+All exports will be completed and downloaded automatically!
+
+---
+
+## 🛡️ Best Practices & Rate Limits
 
 - **Cooldown Mode**: If Instagram temporarily rate limits requests, the extension will automatically pause in **Cooldown Mode** and safely retry after the cooldown expires.
 - **Account Safety**: For high-volume exports, consider using a secondary/throwaway Instagram account to protect your main profile.
@@ -78,4 +107,4 @@
 
 ## ⚖️ Disclaimer
 
-This extension is an independent open-source tool developed for personal data backup and research purposes. It is **not** affiliated with, endorsed, or sponsored by Instagram or Meta Platforms, Inc. Use responsibly in accordance with Instagram's Terms of Service.
+This extension is an independent open-source tool developed for personal data backup and research purposes. It is **not** affiliated with, endorsed, or sponsored by Instagram or Meta Platforms, Inc.
